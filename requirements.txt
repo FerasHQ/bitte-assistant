@@ -1,0 +1,6 @@
+openai==1.109.1
+python-dotenv==1.0.1
+streamlit==1.51.0
+
+# library for images with streamlit
+Pillow==10.4.0
